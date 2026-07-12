@@ -23,9 +23,9 @@ def cal():
             max=c
             mode=i
 
-    print("Mean =", mean)
-    print("Median =", med)
-    print("Mode =", mode)
+    print("Mean =",mean)
+    print("Median =",med)
+    print("Mode =",mode)
 
 
 def main():
